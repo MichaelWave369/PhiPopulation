@@ -1,0 +1,48 @@
+name: PhiPopulation verification
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main, 'operation/phipopulation-*']
+permissions:
+  contents: read
+jobs:
+  reference:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-2022]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 8
+    steps:
+      - name: Use pinned Python with native Windows build
+        uses: actions/setup-python@83679a892e2d95755f2dac6acb0bfd1e9ac5d548
+        with:
+          python-version: '3.12.10'
+      - name: Check out exact public source without credentials
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_SHA" =~ ^[0-9a-f]{40}$ ]]
+          git init --quiet .
+          git fetch --quiet --no-tags --depth=1 https://github.com/MichaelWave369/PhiPopulation.git "$GITHUB_SHA"
+          git checkout --quiet --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          git show -s --format='%H %s' HEAD
+      - name: Test the reference
+        shell: bash
+        run: python -m unittest discover -s tests -v
+      - name: Configure pinned Node for the Studio
+        uses: actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903
+        with:
+          node-version: '22.22.1'
+          package-manager-cache: false
+      - name: Test and build the actual Studio
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm --prefix studio ci --ignore-scripts --no-audit --no-fund --registry=https://registry.npmjs.org
+          npm --prefix studio test
+          npm --prefix studio run build
+          python -m unittest discover -s tests -v
+          python -m phipopulation validate examples/commons.json

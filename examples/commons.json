@@ -1,0 +1,8 @@
+{
+  "schema": "phipopulation.scenario.v1",
+  "name": "Open Commons",
+  "seed": 369,
+  "size": 27,
+  "classification": "SIMULATION",
+  "authority": "none"
+}
