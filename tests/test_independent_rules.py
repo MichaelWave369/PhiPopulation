@@ -1,4 +1,5 @@
 """A separate scalar verifier, no calls to World.plan/apply or journal.inspect."""
+from contextlib import closing
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -15,7 +16,7 @@ def stable(x):
 def verify_fixture(path,scenario):
     """Check event sequencing/links and independent scalar state reduction from recorded inputs."""
     facts=[[i%min(9,scenario["size"]),False] for i in range(scenario["size"])]
-    with sqlite3.connect(path) as db:
+    with closing(sqlite3.connect(path)) as db:
         header,tail=db.execute("SELECT doc,sha FROM header").fetchone()
         if stable(json.loads(header))!=tail:
             raise ValueError("bad genesis pin")
