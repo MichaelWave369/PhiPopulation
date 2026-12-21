@@ -9,3 +9,5 @@
 - R04 [#4](https://github.com/MichaelWave369/PhiPopulation/pull/4), main `1881ffccec0209fc3a6ea686947c445dd087af35`. 13 local Python tests; [Linux/Windows PR workflow](https://github.com/MichaelWave369/PhiPopulation/actions/runs/50701767996). Fixture completed 1,000 typed proposals in 40 serial batches. No live model call.
 
 - R05 [#5](https://github.com/MichaelWave369/PhiPopulation/pull/5), main `25ebf1b8b31e75bb7e231b45f9cf4498da65466c`. 15 local Python tests; [Linux/Windows PR workflow](https://github.com/MichaelWave369/PhiPopulation/actions/runs/50701909790). Collaboration, refusal and scarcity are retained together.
+
+- R06 [#6](https://github.com/MichaelWave369/PhiPopulation/pull/6), main `982e2e411a5d4bb9b053a17ba2faa07b4d48419c`. 19 local Python tests; [Linux/Windows PR workflow](https://github.com/MichaelWave369/PhiPopulation/actions/runs/50702057490). Concurrent duplicate payment committed once; denied, stale, faulted and expired operations did not leak escrow.
