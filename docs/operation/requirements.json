@@ -1,0 +1,55 @@
+{
+  "schema": "phipopulation.requirements.v1",
+  "rungs": [
+    {
+      "id": "R01",
+      "requirement": "Foundation",
+      "status": "candidate"
+    },
+    {
+      "id": "R02",
+      "requirement": "FR-01",
+      "status": "planned"
+    },
+    {
+      "id": "R03",
+      "requirement": "FR-02",
+      "status": "planned"
+    },
+    {
+      "id": "R04",
+      "requirement": "FR-03",
+      "status": "planned"
+    },
+    {
+      "id": "R05",
+      "requirement": "FR-04",
+      "status": "planned"
+    },
+    {
+      "id": "R06",
+      "requirement": "FR-05",
+      "status": "planned"
+    },
+    {
+      "id": "R07",
+      "requirement": "FR-06",
+      "status": "planned"
+    },
+    {
+      "id": "R08",
+      "requirement": "FR-07",
+      "status": "planned"
+    },
+    {
+      "id": "R09",
+      "requirement": "FR-08",
+      "status": "planned"
+    },
+    {
+      "id": "R10",
+      "requirement": "FR-09",
+      "status": "planned"
+    }
+  ]
+}
