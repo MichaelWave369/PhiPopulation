@@ -32,6 +32,10 @@ jobs:
       - name: Test the reference
         shell: bash
         run: python -m unittest discover -s tests -v
+      - name: Check abstract accounting model when local Z3 is present
+        if: runner.os == 'Linux'
+        shell: bash
+        run: python formal/run.py
       - name: Configure pinned Node for the Studio
         uses: actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903
         with:
