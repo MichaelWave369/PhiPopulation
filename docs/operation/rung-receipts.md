@@ -7,3 +7,5 @@
 - R03 [#3](https://github.com/MichaelWave369/PhiPopulation/pull/3), main `a313e4ad0704fc3cfe1c6cda46ea04748b5f9b43`. 10 local Python tests; [Linux/Windows PR workflow](https://github.com/MichaelWave369/PhiPopulation/actions/runs/50701601184). 369 participants × 100 rule ticks replayed to the same state and chain digest; restart after an actual subprocess crash was tested.
 
 - R04 [#4](https://github.com/MichaelWave369/PhiPopulation/pull/4), main `1881ffccec0209fc3a6ea686947c445dd087af35`. 13 local Python tests; [Linux/Windows PR workflow](https://github.com/MichaelWave369/PhiPopulation/actions/runs/50701767996). Fixture completed 1,000 typed proposals in 40 serial batches. No live model call.
+
+- R05 [#5](https://github.com/MichaelWave369/PhiPopulation/pull/5), main `25ebf1b8b31e75bb7e231b45f9cf4498da65466c`. 15 local Python tests; [Linux/Windows PR workflow](https://github.com/MichaelWave369/PhiPopulation/actions/runs/50701909790). Collaboration, refusal and scarcity are retained together.
