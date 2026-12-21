@@ -14,12 +14,12 @@
     {
       "id": "R03",
       "requirement": "FR-02",
-      "status": "candidate"
+      "status": "merged_verified"
     },
     {
       "id": "R04",
       "requirement": "FR-03",
-      "status": "planned"
+      "status": "candidate"
     },
     {
       "id": "R05",
