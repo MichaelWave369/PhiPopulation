@@ -1,0 +1,50 @@
+{
+  "schema": "phipopulation.sources.v1",
+  "sources": [
+    {
+      "name": "PhiGenesis",
+      "path": "README.md",
+      "sha": "0ea4c24a3b0961fccf7d38cf2d8445e24df391bc"
+    },
+    {
+      "name": "Altermath",
+      "path": "research/relational-universe-20261124/README.md",
+      "sha": "9506ff78dec6e14b5006039b87cc34aba33d0bc9"
+    },
+    {
+      "name": "PhiField",
+      "path": "README.md",
+      "sha": "c1d8d453c7cb3ae65fbcc2bed1236cc83dc69e90"
+    },
+    {
+      "name": "PhiLemma",
+      "path": "README.md",
+      "sha": "548a55cd24540b4b7741bd5e245c0e9b9923367d"
+    },
+    {
+      "name": "PhiInfinitum",
+      "path": "docs/receipt.md",
+      "sha": "86b8844136c84a321ddad206a66f8fbc944fc5eb"
+    },
+    {
+      "name": "phibot",
+      "path": "src/adapters/dry-run.ts",
+      "sha": "cd5c5f5c406e5788b8ad9fa34ab20aeaab4353bd"
+    },
+    {
+      "name": "PhiMadaPrime",
+      "path": "docs/ascendancy-anc.md",
+      "sha": "c1fac41bdc6a3813e4da1bd86f7a0b3b1b92aef8"
+    },
+    {
+      "name": "SuperPhiVessel",
+      "path": "interop/r13-fixture.mjs",
+      "sha": "74368e67fe59faecf42d1b9b6d752e9623981e10"
+    },
+    {
+      "name": "PhiMarket",
+      "path": null,
+      "sha": null
+    }
+  ]
+}

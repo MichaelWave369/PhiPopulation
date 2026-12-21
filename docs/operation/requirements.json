@@ -44,12 +44,12 @@
     {
       "id": "R09",
       "requirement": "FR-08",
-      "status": "candidate"
+      "status": "merged_verified"
     },
     {
       "id": "R10",
       "requirement": "FR-09",
-      "status": "planned"
+      "status": "candidate"
     }
   ]
 }
