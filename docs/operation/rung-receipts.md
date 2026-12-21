@@ -11,3 +11,5 @@
 - R05 [#5](https://github.com/MichaelWave369/PhiPopulation/pull/5), main `25ebf1b8b31e75bb7e231b45f9cf4498da65466c`. 15 local Python tests; [Linux/Windows PR workflow](https://github.com/MichaelWave369/PhiPopulation/actions/runs/50701909790). Collaboration, refusal and scarcity are retained together.
 
 - R06 [#6](https://github.com/MichaelWave369/PhiPopulation/pull/6), main `982e2e411a5d4bb9b053a17ba2faa07b4d48419c`. 19 local Python tests; [Linux/Windows PR workflow](https://github.com/MichaelWave369/PhiPopulation/actions/runs/50702057490). Concurrent duplicate payment committed once; denied, stale, faulted and expired operations did not leak escrow.
+
+- R07 [#7](https://github.com/MichaelWave369/PhiPopulation/pull/7), main `7dacae21c6b388babb4823ed0aff26d2dfe2d1a3`. 21 local Python tests; [Linux/Windows PR workflow](https://github.com/MichaelWave369/PhiPopulation/actions/runs/50702240498). Branch-only institutions preserved modeled dissent and adverse overhead.

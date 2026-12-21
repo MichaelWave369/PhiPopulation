@@ -1,0 +1,5 @@
+# R08 · The local observatory
+
+Build the Studio, then run `python -m phipopulation.observatory` (binds only 127.0.0.1:8769). It serves only the UI, hashed local assets and the versioned local interface. An exact Host, OS loopback, same-origin JSON write, per-process random session token and explicit operation schema guard mutations. The work directory should be private to the OS user; this is not protection against other processes running as that user. It is not a multi-user server.
+
+The browser controls the actual rule journal; resume is a finite five-tick burst and pauses again. Studio scope: 3–369 entities, 100 ticks per run, 64 local namespaces, no automatic deletes. The social, ANC and institution tabs display independently recorded synthetic comparison fixtures for the chosen scenario, not implicit runtime activation inside the rule clock. Import/export validates the saved rule cursor by exact deterministic replay. The export is a portable rule snapshot, not a signed artifact or a full workspace backup. Local model execution and live links remain unavailable here.
