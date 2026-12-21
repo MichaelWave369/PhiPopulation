@@ -13,3 +13,7 @@
 - R06 [#6](https://github.com/MichaelWave369/PhiPopulation/pull/6), main `982e2e411a5d4bb9b053a17ba2faa07b4d48419c`. 19 local Python tests; [Linux/Windows PR workflow](https://github.com/MichaelWave369/PhiPopulation/actions/runs/50702057490). Concurrent duplicate payment committed once; denied, stale, faulted and expired operations did not leak escrow.
 
 - R07 [#7](https://github.com/MichaelWave369/PhiPopulation/pull/7), main `7dacae21c6b388babb4823ed0aff26d2dfe2d1a3`. 21 local Python tests; [Linux/Windows PR workflow](https://github.com/MichaelWave369/PhiPopulation/actions/runs/50702240498). Branch-only institutions preserved modeled dissent and adverse overhead.
+
+- R08 [#8](https://github.com/MichaelWave369/PhiPopulation/pull/8), main `547789ed1a93ae6483dde2dc178afba5a9223f6a`. 23 local Python tests; [Linux/Windows PR workflow](https://github.com/MichaelWave369/PhiPopulation/actions/runs/50702441857). Local Chromium ran the actual Studio at 1280 px and 390 px, including exact export/import, fork, reopening, and no off-origin requests.
+
+- R09 first red gate: exact head `e2243e3`; [Windows PR job](https://github.com/MichaelWave369/PhiPopulation/actions/runs/50702639915/job/156454835253) reported `WinError 32` when deleting a live SQLite file. The independent test now explicitly closes Python's SQLite connection on both the normal and exception paths before temporary-directory teardown. All assertions and required jobs are preserved.

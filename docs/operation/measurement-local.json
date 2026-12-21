@@ -1,0 +1,248 @@
+{
+  "schema": "phipopulation.measurements.v1",
+  "scope": "Dot cloud Linux CPU, no WaveLab or live models",
+  "process_scale_limits": {
+    "bytes_virtual": 536870912,
+    "wall_seconds": 45
+  },
+  "paired": {
+    "failures": 0,
+    "metric": "overhead_units",
+    "paired": {
+      "adverse-overhead": {
+        "excluded_pairs": 0,
+        "interval": [
+          18,
+          18
+        ],
+        "mean_delta": 18,
+        "method": "95% percentile bootstrap of paired seed runs, 2,000 draws; descriptive",
+        "paired_runs": 9
+      },
+      "bilateral": {
+        "excluded_pairs": 0,
+        "interval": [
+          0,
+          0
+        ],
+        "mean_delta": 0,
+        "method": "95% percentile bootstrap of paired seed runs, 2,000 draws; descriptive",
+        "paired_runs": 9
+      },
+      "gifting": {
+        "excluded_pairs": 0,
+        "interval": [
+          0,
+          0
+        ],
+        "mean_delta": 0,
+        "method": "95% percentile bootstrap of paired seed runs, 2,000 draws; descriptive",
+        "paired_runs": 9
+      },
+      "project-pool": {
+        "excluded_pairs": 0,
+        "interval": [
+          0,
+          0
+        ],
+        "mean_delta": 0,
+        "method": "95% percentile bootstrap of paired seed runs, 2,000 draws; descriptive",
+        "paired_runs": 9
+      }
+    },
+    "planned": 45,
+    "preregistration_sha256": "854ee95e6db8dba9eb6a9b2c0a6543301657b72c0e7ba31bba633dc1cc05035e",
+    "scenario_sha256": "ad405ca5d2c707631077209070228be9dd27a528fb4eb52754f519528f7c0300"
+  },
+  "scale-1000": {
+    "admissions_per_tick": 512,
+    "authority": "none",
+    "chain_replay_verified": true,
+    "classification": "RULE_SIMULATION",
+    "elapsed_s": 1.1010654560000148,
+    "host": "Linux",
+    "process_peak_rss_bytes": 18743296,
+    "python": "3.12.16",
+    "replay_s": 1.1801173659999904,
+    "size": 1000,
+    "sql_file_bytes_after_close": 888832,
+    "state_sha256": "aefc8162047a9c32babccdfd8279f3cadfaa4563c1a1d1d6ff3cb7beb5dff6f5",
+    "ticks": 100,
+    "total_admissions": 51200
+  },
+  "scale-10000": {
+    "admissions_per_tick": 512,
+    "authority": "none",
+    "chain_replay_verified": true,
+    "classification": "RULE_SIMULATION",
+    "elapsed_s": 2.0122482699999864,
+    "host": "Linux",
+    "process_peak_rss_bytes": 28413952,
+    "python": "3.12.16",
+    "replay_s": 1.7469839719999527,
+    "size": 10000,
+    "sql_file_bytes_after_close": 905216,
+    "state_sha256": "1f7db0a59ddd6776bb9bcf5dbd4625a10b49128f616c9bba26cc7e678e7f3a3d",
+    "ticks": 100,
+    "total_admissions": 51200
+  },
+  "scale-10000-repeat": {
+    "admissions_per_tick": 512,
+    "authority": "none",
+    "chain_replay_verified": true,
+    "classification": "RULE_SIMULATION",
+    "elapsed_s": 1.9781193290000374,
+    "host": "Linux",
+    "process_peak_rss_bytes": 28418048,
+    "python": "3.12.16",
+    "replay_s": 1.8126345580000134,
+    "size": 10000,
+    "sql_file_bytes_after_close": 905216,
+    "state_sha256": "1f7db0a59ddd6776bb9bcf5dbd4625a10b49128f616c9bba26cc7e678e7f3a3d",
+    "ticks": 100,
+    "total_admissions": 51200
+  },
+  "size_sensitivity": [
+    {
+      "failures": 0,
+      "paired": {
+        "adverse-overhead": {
+          "excluded_pairs": 0,
+          "interval": [
+            6,
+            6
+          ],
+          "mean_delta": 6,
+          "method": "95% percentile bootstrap of paired seed runs, 2,000 draws; descriptive",
+          "paired_runs": 9
+        },
+        "bilateral": {
+          "excluded_pairs": 0,
+          "interval": [
+            0,
+            0
+          ],
+          "mean_delta": 0,
+          "method": "95% percentile bootstrap of paired seed runs, 2,000 draws; descriptive",
+          "paired_runs": 9
+        },
+        "gifting": {
+          "excluded_pairs": 0,
+          "interval": [
+            0,
+            0
+          ],
+          "mean_delta": 0,
+          "method": "95% percentile bootstrap of paired seed runs, 2,000 draws; descriptive",
+          "paired_runs": 9
+        },
+        "project-pool": {
+          "excluded_pairs": 0,
+          "interval": [
+            0,
+            0
+          ],
+          "mean_delta": 0,
+          "method": "95% percentile bootstrap of paired seed runs, 2,000 draws; descriptive",
+          "paired_runs": 9
+        }
+      },
+      "planned": 45,
+      "size": 9
+    },
+    {
+      "failures": 0,
+      "paired": {
+        "adverse-overhead": {
+          "excluded_pairs": 0,
+          "interval": [
+            18,
+            18
+          ],
+          "mean_delta": 18,
+          "method": "95% percentile bootstrap of paired seed runs, 2,000 draws; descriptive",
+          "paired_runs": 9
+        },
+        "bilateral": {
+          "excluded_pairs": 0,
+          "interval": [
+            0,
+            0
+          ],
+          "mean_delta": 0,
+          "method": "95% percentile bootstrap of paired seed runs, 2,000 draws; descriptive",
+          "paired_runs": 9
+        },
+        "gifting": {
+          "excluded_pairs": 0,
+          "interval": [
+            0,
+            0
+          ],
+          "mean_delta": 0,
+          "method": "95% percentile bootstrap of paired seed runs, 2,000 draws; descriptive",
+          "paired_runs": 9
+        },
+        "project-pool": {
+          "excluded_pairs": 0,
+          "interval": [
+            0,
+            0
+          ],
+          "mean_delta": 0,
+          "method": "95% percentile bootstrap of paired seed runs, 2,000 draws; descriptive",
+          "paired_runs": 9
+        }
+      },
+      "planned": 45,
+      "size": 27
+    },
+    {
+      "failures": 0,
+      "paired": {
+        "adverse-overhead": {
+          "excluded_pairs": 0,
+          "interval": [
+            72,
+            72
+          ],
+          "mean_delta": 72,
+          "method": "95% percentile bootstrap of paired seed runs, 2,000 draws; descriptive",
+          "paired_runs": 9
+        },
+        "bilateral": {
+          "excluded_pairs": 0,
+          "interval": [
+            0,
+            0
+          ],
+          "mean_delta": 0,
+          "method": "95% percentile bootstrap of paired seed runs, 2,000 draws; descriptive",
+          "paired_runs": 9
+        },
+        "gifting": {
+          "excluded_pairs": 0,
+          "interval": [
+            0,
+            0
+          ],
+          "mean_delta": 0,
+          "method": "95% percentile bootstrap of paired seed runs, 2,000 draws; descriptive",
+          "paired_runs": 9
+        },
+        "project-pool": {
+          "excluded_pairs": 0,
+          "interval": [
+            0,
+            0
+          ],
+          "mean_delta": 0,
+          "method": "95% percentile bootstrap of paired seed runs, 2,000 draws; descriptive",
+          "paired_runs": 9
+        }
+      },
+      "planned": 45,
+      "size": 108
+    }
+  ]
+}

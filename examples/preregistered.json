@@ -1,0 +1,24 @@
+{
+  "schema": "phipopulation.experiment.v1",
+  "question": "Does optional project pooling change the recorded overhead proxy versus no ANC in this finite fixture?",
+  "seeds": [
+    9,
+    27,
+    108,
+    369,
+    370,
+    371,
+    501,
+    600,
+    777
+  ],
+  "arms": [
+    "no-anc",
+    "gifting",
+    "bilateral",
+    "project-pool",
+    "adverse-overhead"
+  ],
+  "metric": "overhead_units",
+  "missing_policy": "Preserve one row for every planned arm; pair only when both run-level measures exist."
+}
