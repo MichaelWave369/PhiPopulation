@@ -16,3 +16,14 @@ python -m phipopulation.observatory
 ```
 
 Use Python 3.12 and Node 22.22.1. Prerequisites and the first npm install can require network; scenario validation and the built Studio do not. Open http://127.0.0.1:8769. Do not expose the local server to other hosts. See [constitution](docs/operation/constitution.md) and the [requirements register](docs/operation/requirements.json).
+
+## Reproduce the evidence
+
+- [Operations and original scope](docs/operation/constitution.md)
+- [Operator guide, launch, backup and recovery](docs/operation/operator.md)
+- [Preregistered comparisons and benchmark commands](docs/operation/experiments.md)
+- [Recorded Linux measurements](docs/operation/measurement-local.json)
+- [Versioned mock integration mappings](docs/operation/interop.md)
+- [Rung test and merge receipts](docs/operation/rung-receipts.md)
+
+No installation writes are required to run an already built candidate. This project does not deploy itself, change another repository, or interact with a real workforce or wallet.
