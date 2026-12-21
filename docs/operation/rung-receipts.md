@@ -5,3 +5,5 @@
 - R02 [#2](https://github.com/MichaelWave369/PhiPopulation/pull/2), main `3be08de2b0e6427159be21a473d64c493bcd04bc`. Six Python tests; [Linux/Windows PR CI](https://github.com/MichaelWave369/PhiPopulation/actions/runs/50701413866). Local Python 3.12.16, 1,000 fictional entities: 34.0 ms uninstrumented, 1,466,873 bytes traced allocator peak (not RSS), 276,848 bytes canonical snapshot, same hash across runs (`ac7d87a5…`).
 
 - R03 [#3](https://github.com/MichaelWave369/PhiPopulation/pull/3), main `a313e4ad0704fc3cfe1c6cda46ea04748b5f9b43`. 10 local Python tests; [Linux/Windows PR workflow](https://github.com/MichaelWave369/PhiPopulation/actions/runs/50701601184). 369 participants × 100 rule ticks replayed to the same state and chain digest; restart after an actual subprocess crash was tested.
+
+- R04 [#4](https://github.com/MichaelWave369/PhiPopulation/pull/4), main `1881ffccec0209fc3a6ea686947c445dd087af35`. 13 local Python tests; [Linux/Windows PR workflow](https://github.com/MichaelWave369/PhiPopulation/actions/runs/50701767996). Fixture completed 1,000 typed proposals in 40 serial batches. No live model call.
